@@ -1,2 +1,15 @@
 node_modules/
 .DS_Store
+
+# Vendor-specific AI / IDE configs (enforced by repo-doctor)
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.windsurfrules
+claude-ready.md
+.claude/
+.cursor/
+.codex/
+.gemini/
+.worktrees/
+.verify/
